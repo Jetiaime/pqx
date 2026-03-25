@@ -1,0 +1,51 @@
+run:
+  timeout: 5m
+  tests: true
+
+linters:
+  enable:
+    - errcheck
+    - govet
+    - staticcheck
+    - gofmt
+    - ineffassign
+    - unused
+
+linters-settings:
+  errcheck:
+    check-type-assertions: true
+    check-blank: true
+  govet:
+    checks:
+      - all
+      - "!*fieldalignment"
+  staticcheck:
+    checks:
+      - all
+      - SA*
+  gofmt:
+    simplify: true
+
+issues:
+  exclude-use-default: false
+  max-issues-per-linter: 50
+  max-same-issues: 10
+  exclude-rules:
+    - path: _test\.go
+      linters:
+        - errcheck
+    - path: cmd/pqx/main_test\.go
+      linters:
+        - errcheck
+    - source: "defer f.Close\\(\\)"
+      linters:
+        - errcheck
+    - source: "fmt\\.Fprintln"
+      linters:
+        - errcheck
+    - source: "fmt\\.Fprintf"
+      linters:
+        - errcheck
+    - source: "MarkFlagRequired"
+      linters:
+        - errcheck

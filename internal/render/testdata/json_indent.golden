@@ -1,0 +1,9 @@
+{
+  "name": "demo",
+  "count": 3,
+  "active": true,
+  "tags": [
+    "a",
+    "b"
+  ]
+}

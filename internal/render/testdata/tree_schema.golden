@@ -1,0 +1,4 @@
+schema  R=0  D=0  REQUIRED
+├── id  R=0  D=0  REQUIRED  INT64  INTEGER
+└── attributes  R=0  D=1  OPTIONAL
+    └── score  R=0  D=1  OPTIONAL  DOUBLE

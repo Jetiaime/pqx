@@ -1,0 +1,9 @@
+sample.parquet
+├── magic: PAR1
+├── version: 2
+├── created_by: pqx-test
+├── rows: 12,345
+├── row_groups: 0
+├── columns: 0
+├── file_size: 1.5 KB
+└── footer_size: 256 bytes
